@@ -1,0 +1,73 @@
+{
+  "id": "sunless-citadel-ose",
+  "title": "The Sunless Citadel – OSE Compendium",
+  "description": "A full Foundry VTT compendium for The Sunless Citadel (Bruce R. Cordell, 2000), converted from D&D 3e to Old-School Essentials. Includes all monsters, named NPCs, magic items, spells, random tables, journal entries for every key area, and placeholder scenes for both dungeon levels.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "11",
+    "verified": "12"
+  },
+  "authors": [
+    {
+      "name": "Bruce R. Cordell / WotC (adventure); OSE conversion for Foundry VTT"
+    }
+  ],
+  "packs": [
+    {
+      "name": "monsters",
+      "label": "Sunless Citadel – Monsters",
+      "path": "packs/monsters.db",
+      "type": "Actor",
+      "system": "ose",
+      "module": "sunless-citadel-ose"
+    },
+    {
+      "name": "characters",
+      "label": "Sunless Citadel – NPCs & Named Creatures",
+      "path": "packs/characters.db",
+      "type": "Actor",
+      "system": "ose",
+      "module": "sunless-citadel-ose"
+    },
+    {
+      "name": "magic-items",
+      "label": "Sunless Citadel – Magic Items & Gear",
+      "path": "packs/magic-items.db",
+      "type": "Item",
+      "system": "ose",
+      "module": "sunless-citadel-ose"
+    },
+    {
+      "name": "spells",
+      "label": "Sunless Citadel – Spells",
+      "path": "packs/spells.db",
+      "type": "Item",
+      "system": "ose",
+      "module": "sunless-citadel-ose"
+    },
+    {
+      "name": "tables",
+      "label": "Sunless Citadel – Random Tables",
+      "path": "packs/tables.db",
+      "type": "RollTable",
+      "module": "sunless-citadel-ose"
+    },
+    {
+      "name": "journal",
+      "label": "Sunless Citadel – Journal Entries",
+      "path": "packs/journal.db",
+      "type": "JournalEntry",
+      "module": "sunless-citadel-ose"
+    },
+    {
+      "name": "scenes",
+      "label": "Sunless Citadel – Scenes",
+      "path": "packs/scenes.db",
+      "type": "Scene",
+      "module": "sunless-citadel-ose"
+    }
+  ],
+  "manifest": "https://raw.githubusercontent.com/prizrenbucpapaj-sudo/sunless-citadel-ose/main/module.json",
+  "download": "https://github.com/prizrenbucpapaj-sudo/sunless-citadel-ose/archive/refs/heads/main.zip",
+  "url": "https://github.com/prizrenbucpapaj-sudo/sunless-citadel-ose"
+}
